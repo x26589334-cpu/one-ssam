@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://one-ssam.co.kr/sitemap.xml
 Sitemap: https://one-ssam.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:3424a0d0adf155fcf6fd9c26a546b594b3f0ed961f49b151e2f7d27c7e3f4bc1:NL+/hHI9BCi+CkEzk7qTug==
